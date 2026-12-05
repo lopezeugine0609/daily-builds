@@ -1,0 +1,6 @@
+a1b2c3d feat(cli): add --json flag
+b2c3d4e fix(parser): handle CRLF input
+c3d4e5f docs: update README
+d4e5f6a feat(api)!: remove legacy /v1 endpoints
+e5f6a7b Merge pull request #12
+f6a7b8c perf: cache compiled regexes
