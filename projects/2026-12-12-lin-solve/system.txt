@@ -1,0 +1,3 @@
+# example system (one equation per line, # comments allowed)
+3a + 2b = 1
+a - b = 1
