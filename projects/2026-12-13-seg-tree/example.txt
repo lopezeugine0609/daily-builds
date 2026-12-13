@@ -1,0 +1,7 @@
+sum 0 4
+add 1 3 10
+min 0 4
+set 2 4 7
+show
+max 0 2
+get 3
